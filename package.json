@@ -1,0 +1,11 @@
+{
+  "name": "he-thong-thi-hdtn-gio-linh",
+  "version": "1.0.0",
+  "description": "Hệ thống thi trực tuyến, tự động chấm điểm và quản lý hồ sơ chuyên môn môn Hoạt động trải nghiệm, hướng nghiệp - Sở GD-ĐT Quảng Trị - Trung tâm GDNN-GDTX Gio Linh (GV: Nguyễn Giang Nam)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Nguyễn Giang Nam - Trung tâm GDNN-GDTX Gio Linh",
+  "license": "MIT"
+}
